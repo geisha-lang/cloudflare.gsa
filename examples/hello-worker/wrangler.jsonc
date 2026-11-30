@@ -1,0 +1,6 @@
+{
+  "$schema": "https://raw.githubusercontent.com/cloudflare/workers-sdk/main/node_modules/wrangler/config-schema.json",
+  "name": "geisha-hello-worker",
+  "main": "src/worker.mjs",
+  "compatibility_date": "2025-01-01"
+}

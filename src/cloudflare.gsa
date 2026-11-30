@@ -1,0 +1,11 @@
+/// Unofficial Geisha bindings and runtime adapters for Cloudflare.
+///
+/// Currently provides `cloudflare.worker` for building Cloudflare Workers
+/// targeting `--target wasm-gc` or `--target js`.
+
+pub use cloudflare.worker.{
+    Method, Get, Post, Put, Delete, Patch, Head, Options, Other,
+    Request, Response,
+    parseMethod, text, ok, json, html, redirect, notFound, withHeader,
+    reqHeader, pushJsonStr, jsonStr, encodeWireResponse, dispatchFetch
+}

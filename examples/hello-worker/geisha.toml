@@ -1,0 +1,9 @@
+name = "hello_worker"
+version = "0.1.0"
+
+[deps]
+cloudflare = { path = "../.." }
+
+[target.wasm-gc]
+exports = ["cf_fetch"]
+owns_main = true
