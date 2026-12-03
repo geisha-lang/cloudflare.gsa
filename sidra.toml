@@ -1,0 +1,4 @@
+name = "cloudflare"
+version = "0.2.0"
+src_dir = "src"
+tests = ["tests/spec.sdr"]

@@ -1,4 +1,4 @@
-/// Unofficial Geisha bindings and runtime adapters for Cloudflare.
+/// Unofficial Sidra bindings and runtime adapters for Cloudflare.
 ///
 /// Currently provides `cloudflare.worker` for building Cloudflare Workers
 /// targeting `--target wasm-gc` or `--target js`.

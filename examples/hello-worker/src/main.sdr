@@ -9,7 +9,7 @@ def fib(n: Int): Int =
 
 def handle(req: Request): Response = match (req.reqMethod, req.reqPath) {
     (Get, "/") ->
-        withHeader(ok("Hello from Geisha WasmGC on Cloudflare Workers! fib(10)=" + intToStr(fib(10))), "x-powered-by", "geisha-wasmgc"),
+        withHeader(ok("Hello from Sidra WasmGC on Cloudflare Workers! fib(10)=" + intToStr(fib(10))), "x-powered-by", "sidra-wasmgc"),
     (Get, "/json") -> {
         let ua = reqHeader(req, "user-agent");
         json(200, "{\"ok\":true,\"fib10\":" + intToStr(fib(10)) + ",\"ua\":" + jsonStr(ua) + "}")

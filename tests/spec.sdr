@@ -1,4 +1,4 @@
-// Unit tests for `cloudflare.gsa` (`tests/spec.gsa`).
+// Unit tests for `cloudflare.sdr` (`tests/spec.sdr`).
 
 use sys.io.{eprintLn}
 use sys.proc.{exit}
@@ -41,10 +41,10 @@ def main(): Void = {
         r1
     );
 
-    let r2 = dispatchFetch("GET", "/json", "", "{\"accept\":\"*/*\",\"user-agent\":\"geisha/1.0\"}", "", handleTest);
+    let r2 = dispatchFetch("GET", "/json", "", "{\"accept\":\"*/*\",\"user-agent\":\"sidra/1.0\"}", "", handleTest);
     assertEq(
         "dispatch_json_header",
-        "{\"status\":200,\"headers\":{\"content-type\":\"application/json; charset=utf-8\"},\"body\":\"{\\\"ua\\\":\\\"geisha/1.0\\\"}\"}",
+        "{\"status\":200,\"headers\":{\"content-type\":\"application/json; charset=utf-8\"},\"body\":\"{\\\"ua\\\":\\\"sidra/1.0\\\"}\"}",
         r2
     );
 

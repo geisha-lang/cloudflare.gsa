@@ -1,4 +1,4 @@
-// Thin Cloudflare Workers ESM adapter for Geisha `--target wasm-gc` (and `--target js`).
+// Thin Cloudflare Workers ESM adapter for Sidra `--target wasm-gc` (and `--target js`).
 
 export function createFetchHandler(wasmModuleOrGlue, maybeGlue, handlerName = "cf_fetch") {
   let glue = maybeGlue;
@@ -10,7 +10,7 @@ export function createFetchHandler(wasmModuleOrGlue, maybeGlue, handlerName = "c
 
   const fn = glue[handlerName];
   if (typeof fn !== "function") {
-    throw new Error(`Geisha CF Worker handler '${handlerName}' is not exported`);
+    throw new Error(`Sidra CF Worker handler '${handlerName}' is not exported`);
   }
 
   return {
